@@ -1,1 +1,80 @@
-# -
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore universities, programmes and scholarship information for studying in China.">
+  <title>Study in China | Explore Your Path</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Study in China home"><span class="brand-mark">S</span><span>STUDY IN CHINA</span></a>
+  <nav><a href="#universities" data-i18n="navUniversities">Universities</a><a href="#scholarships" data-i18n="navScholarships">Scholarships</a><a href="#about" data-i18n="navAbout">About</a></nav>
+  <button id="langToggle" class="lang-btn" type="button">中文</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow" data-i18n="eyebrow">YOUR STARTING POINT FOR STUDYING IN CHINA</p>
+      <h1 data-i18n="heroTitle">Explore universities.<br>Understand your options.</h1>
+      <p class="hero-sub" data-i18n="heroSub">A practical information portal to help international students explore universities, programmes and scholarship opportunities in China.</p>
+      <a class="primary-link" href="#universities" data-i18n="exploreBtn">Explore universities <span>↗</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="art-card"><span class="art-small">CHINA</span><strong>你的<br>下一站</strong><span class="art-line"></span><span class="art-caption">LEARN · EXPLORE · CONNECT</span></div>
+      <span class="art-stamp">01 / 2026</span>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Portal coverage">
+    <div><strong id="schoolCount">10</strong><span data-i18n="statSchools">Universities</span></div>
+    <div><strong id="programCount">—</strong><span data-i18n="statRecords">Programme & study records</span></div>
+    <div><strong id="scholarshipCount">—</strong><span data-i18n="statScholarships">Scholarship records</span></div>
+  </section>
+
+  <section class="section" id="universities">
+    <div class="section-heading">
+      <div><p class="eyebrow" data-i18n="sectionOne">01 / FIND YOUR UNIVERSITY</p><h2 data-i18n="universityTitle">Explore universities</h2><p class="section-desc" data-i18n="universityDesc">Browse the current university collection and narrow it down by location.</p></div>
+      <span class="count-pill" id="visibleCount">10 universities</span>
+    </div>
+    <div class="filters">
+      <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search university name..." data-i18n-placeholder="searchPlaceholder"></label>
+      <select id="provinceFilter" aria-label="Filter by province"><option value="" data-i18n="allProvinces">All provinces</option></select>
+      <select id="cityFilter" aria-label="Filter by city"><option value="" data-i18n="allCities">All cities</option></select>
+    </div>
+    <div id="universityGrid" class="university-grid"></div>
+    <div id="emptyState" class="empty-state" hidden data-i18n="noResults">No universities match your search.</div>
+  </section>
+
+  <section class="scholar-section" id="scholarships">
+    <div class="section section-heading">
+      <div><p class="eyebrow" data-i18n="sectionTwo">02 / FUNDING INFORMATION</p><h2 data-i18n="scholarshipTitle">Scholarship information</h2><p class="section-desc" data-i18n="scholarshipDesc">Explore scholarship information recorded in the source dataset. Always check the official notice for current eligibility and deadlines.</p></div>
+      <span class="count-pill" id="scholarshipTotal">—</span>
+    </div>
+    <div id="scholarshipList" class="scholarship-list"></div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-inner"><p class="eyebrow" data-i18n="sectionThree">03 / ABOUT THIS PORTAL</p><h2 data-i18n="aboutTitle">Information first.<br>Better decisions next.</h2><p data-i18n="aboutText">This portal is an independent information resource. It helps students start exploring study options in China. It is not a university admissions office or an application agency.</p></div>
+    <div class="notice"><strong data-i18n="noticeTitle">Please note</strong><p data-i18n="noticeText">Information is presented from the source records and may not reflect the latest admissions cycle. Confirm all requirements, scholarship availability and deadlines with the university through its official website.</p></div>
+  </section>
+</main>
+<footer><span>© 2026 STUDY IN CHINA INFORMATION PORTAL</span><span data-i18n="footerText">An independent student information project</span></footer>
+
+<div id="detailModal" class="modal" hidden>
+  <div class="modal-backdrop" data-close="true"></div>
+  <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+    <p class="eyebrow" data-i18n="detailEyebrow">UNIVERSITY PROFILE</p>
+    <h2 id="modalTitle"></h2><p id="modalLocation" class="modal-location"></p>
+    <div id="modalLinks" class="modal-links"></div>
+    <div class="detail-block"><h3 data-i18n="programDetails">Programmes & study information</h3><div id="modalPrograms"></div></div>
+    <div class="detail-block"><h3 data-i18n="scholarshipDetails">Scholarship information</h3><div id="modalScholarships"></div></div>
+    <p class="modal-footnote" data-i18n="detailNote">Source information is reproduced from the current dataset. Please verify details with the university.</p>
+  </article>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
