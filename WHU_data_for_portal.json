@@ -1,0 +1,90 @@
+{
+  "universities": [
+    {
+      "学校名称": "武汉大学",
+      "城市": "武汉",
+      "省份": "湖北",
+      "院校层次": "985 / 211 / 双一流",
+      "院校类型": "综合",
+      "招生官网": "https://sie.whu.edu.cn/",
+      "招生简章/招生来源链接": "https://sie.whu.edu.cn/info/1121/22281.htm"
+    }
+  ],
+  "programs": [
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "中文授课专业目录",
+      "原始内容": "文科 Liberal Arts\n哲学 Philosophy；汉语言文学 Chinese Linguistics and Literature；英语 English Language；俄语 Russian Language；德语 German Language；法语 French Language；西班牙语 Spanish Language；日语 Japanese Language；翻译 Translation Studies；新闻学 Journalism；传播学 Communication；广播电视学 Radio and Television Science；广告学 Advertising；播音与主持艺术 Art of Broadcasting and Anchoring；历史学 History；世界史 World History；考古学 Archaeology；国际经济与贸易 International Economics and Trade；金融学 Finance；工商管理 Business Administration；人力资源管理 Human Resource Management；市场营销 Marketing；经济学 Economics；财政学 Public Finance；保险学 Insurance；会计学 Accounting；财务管理 Financial Management；法学 Law；政治学与行政学 Political Science and Public Administration；外交学 Diplomacy；行政管理 Public Administration；公共事业管理 Public Affairs Management；劳动与社会保障 Labor and Social Security；图书馆学 Library Science；信息管理与信息系统 Information Management and Information System；档案学 Archival Science；编辑出版学 Editing and Publishing Science；大数据管理与应用 Big Data Management and Application；电子商务 Electronic Commerce；汉语言 Chinese Language；戏剧影视文学（门类：文字） Theatre, Film and Television Literature (discipline: text)。\n理工科 Science and Engineering\n数据科学与大数据技术 Data Science and Big Data Technology；数学与应用数学 Mathematics and Applied Mathematics；信息与计算科学 Information and Computing Science；统计学 Statistics；物理学 Physics；材料物理 Material Physics；化学 Chemistry；应用化学 Applied Chemistry；生物科学 Biological Science；地理科学 Geographical Science；地理信息科学 Geographical Information Science；环境科学与工程 Environmental Science and Engineering；土地资源管理 Land Resources Management；智慧城市与空间规划 Smart Cities and Spatial Planning；核工程与核技术 Nuclear Engineering and Nuclear Technology；机械设计制造及其自动化 Mechanical Design Manufacturing and Automation；能源与动力工程 Energy and Power Engineering；能源化学工程 Energy Chemical Engineering；智能制造工程 Intelligent Manufacturing Engineering；智慧能源工程 Intelligent Energy Engineering；电气工程及其自动化 Electrical Engineering and Automation；土木工程 Civil Engineering；工程力学 Engineering Mechanics；智能建造 Intelligent Construction；给排水科学与工程 Water Supply and Drainage Science and Engineering；水利水电工程 Hydropower Engineering；水文与水资源工程 Hydrology and Water Resources Engineering；港口航道与海岸工程 Harbor, Waterway and Coastal Engineering；农业水利工程 Agricultural Water and Environmental Engineering；智慧水利 Intelligent Water Resources Engineering；智慧建筑与建造 Smart Building and Construction；城乡规划 Urban and Rural Planning；环境设计 Environment Design；产品设计 Product Design；通信工程 Communication Engineering；电子信息工程 Electronic and Information Engineering；软件工程 Software Engineering；计算机科学与技术 Computer Science and Technology；网络空间安全 Cyberspace Security；信息安全 Information Security；密码科学与技术 Cryptographic Science and Technology；遥感科学与技术 Remote Sensing Science and Technology；空间信息与数字技术 Spatial Information and Digital Technology；测绘工程 Surveying and Mapping Engineering；导航工程 Navigation Engineering；地球物理学 Geophysics；电波传播与天线 Radio Wave Propagation and Antenna。\n医学类 Medicine\n临床医学 Clinical Medicine；口腔医学 Stomatology；药学 Pharmacy；生物制药 Biopharmaceutics；护理学 Nursing；预防医学 Preventive Medicine；全球健康学 Global Health。\n学制：多数专业四年；临床医学、口腔医学、预防医学五年。具体以专业目录为准。",
+      "原始来源链接": "https://admission.whu.edu.cn/",
+      "备注": "来自武汉大学中文授课本科专业目录；中英文名称按目录保留。招生专业及学制以当年官方目录为准。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "英文授课专业目录",
+      "原始内容": "管理学 Bachelor of Management：工商管理 Business Administration；人力资源管理 Human Resource Management；市场营销 Marketing；会计学 Accounting；财务管理 Financial Management；电子商务 Electronic Commerce（4年）。\n经济学 Bachelor of Economics：金融学 Finance；保险学 Insurance；国际经济与贸易 International Economy and Trade（4年）。\n工学 Bachelor of Engineering：软件工程 Software Engineering（4年）。\n医学 Bachelor of Medicine, Bachelor of Surgery (MBBS)：临床医学 Clinical Medicine（6年）。\n理学 Bachelor of Science：地理科学 Geographical Science；地理信息科学 Geographical Information Science；环境科学 Environmental Science（各4年）。",
+      "原始来源链接": "https://admission.whu.edu.cn/",
+      "备注": "来自武汉大学英文授课本科专业目录；中英文名称按目录保留。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "中文语言要求",
+      "原始内容": "申请中文授课项目：新HSK4级180分（含）以上。母语为汉语或高中阶段使用汉语授课者，经武汉大学认定，可免交HSK成绩。汉语言专业另有插班要求：HSK4级180分及以上、在大学等教育机构学习汉语言一年及以上且成绩优秀，经申请及考核通过，可申请插入二年级；HSK5级180分及以上并满足相同学习经历及考核要求，可申请插入三年级。",
+      "原始来源链接": "https://sie.whu.edu.cn/info/1121/22281.htm",
+      "备注": "2027年入学申请要求；豁免须经学校认定。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "中文课程学费",
+      "原始内容": "本科中文授课：文科 20,000元/学年；理工科 24,000元/学年；医学类 30,000元/学年。",
+      "原始来源链接": "https://admission.whu.edu.cn/",
+      "备注": "金额单位为人民币；费用标准文件未注明明确招生年度，申请前请核实最新标准。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "英文语言要求",
+      "原始内容": "申请英文授课项目：TOEFL 80分及以上、TOEFL Essential 8分及以上，或 IELTS 6.0分及以上。母语为英语或上一学历阶段使用英语授课者，经武汉大学认定，可免交TOEFL、TOEFL Essential及IELTS成绩。",
+      "原始来源链接": "https://sie.whu.edu.cn/info/1121/22281.htm",
+      "备注": "2027年入学申请要求；豁免须经学校认定。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "英文课程学费",
+      "原始内容": "本科英文授课：文科 23,000元/学年；理工科 28,000元/学年；医学类 40,000元/学年。",
+      "原始来源链接": "https://admission.whu.edu.cn/",
+      "备注": "金额单位为人民币；费用标准文件未注明明确招生年度，申请前请核实最新标准。"
+    },
+    {
+      "学校名称": "武汉大学",
+      "信息类别": "选校参考与建议",
+      "原始内容": "【专业优势】法学、国际经济与贸易、新闻学等专业方向值得重点关注。\n【适合学生】建议学业表现优秀、综合素质较强、学习目标明确的学生重点考虑。\n【申请竞争】学校整体吸引力较强，热门专业竞争预计较为激烈，建议优秀学生积极尝试，并合理搭配其他院校。\n【奖学金参考】根据现有项目材料及项目观察，武汉大学目前列出的部分奖学金项目明确面向欧盟成员国或沙特阿拉伯学生；东盟国家申请者应逐项核实国别范围和项目资格，不宜默认所有项目均适用。",
+      "原始来源链接": "",
+      "备注": "以上为项目方选校建议及经验性判断，不代表武汉大学官方录取标准、专业排名或奖学金国别政策。奖学金国别范围以各项目当年正式通知为准。"
+    }
+  ],
+  "scholarships": [
+    {
+      "学校名称": "武汉大学",
+      "奖学金类别": "中国政府奖学金—国别双边项目",
+      "原始说明/标记": "申请时间：2026年12月初至2027年5月。申请人向本国留学生派遣部门（通常为中国驻当地使领馆）申请；具体要求以派遣部门及国家留学基金委通知为准。该文件未在此处列明适用国别清单。",
+      "原始招生来源链接": "https://admission.whu.edu.cn/"
+    },
+    {
+      "学校名称": "武汉大学",
+      "奖学金类别": "中国政府奖学金—欧盟之窗项目",
+      "原始说明/标记": "申请时间：2026年12月至2027年2月。面向非中国籍欧盟成员国优秀学生，支持本科、硕士、博士或进修项目。申请人需查看“留学中国”网站及武汉大学网站的具体通知并按要求提交申请。",
+      "原始招生来源链接": "https://admission.whu.edu.cn/"
+    },
+    {
+      "学校名称": "武汉大学",
+      "奖学金类别": "其他项目奖学金—国际中文教师奖学金",
+      "原始说明/标记": "申请时间：2027年3月初至2027年5月初。需通过 chinese.cn 及武汉大学申请网站分别申请。当前材料未明确该项目是否适用于本科生，申请前须核实具体项目类别及资格。",
+      "原始招生来源链接": "http://www.chinese.cn"
+    },
+    {
+      "学校名称": "武汉大学",
+      "奖学金类别": "其他项目奖学金—沙特阿拉伯国王奖学金",
+      "原始说明/标记": "申请时间：2026年11月1日至2027年5月30日。面向沙特阿拉伯籍优秀学生，支持其在武汉大学完成本科项目；优先考虑已完成预科学习的申请者。可通过武汉大学申请网站申请，并可咨询沙特阿拉伯驻北京文化处。",
+      "原始招生来源链接": "https://admission.whu.edu.cn/"
+    }
+  ]
+}
